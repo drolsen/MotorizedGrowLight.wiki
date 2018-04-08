@@ -1,5 +1,3 @@
-![](https://github.com/drolsen/MotorizedGrowLight/blob/e068f23462bbaa23fae6f73b066b27aaeef1cef2/README/FullExample.jpg?raw=true)
-
 ## Welcome to the DIY Motorized Growl Light Build Page
 Here you are going to learn how to build your very own motorized grow light track to reduce the number of lights you need to grow.
 
