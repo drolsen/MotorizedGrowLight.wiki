@@ -1,4 +1,5 @@
 ## Getting Started & Things to Know
+![](https://github.com/drolsen/MotorizedGrowLight/blob/e068f23462bbaa23fae6f73b066b27aaeef1cef2/README/FullExample.jpg?raw=true)
 
 This is a DIY project, so there is actual physical building required but the build is light and easy to do within in a single afternoon.
 
